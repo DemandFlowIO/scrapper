@@ -1,0 +1,6 @@
+{
+  "name": "Catalog Scraper & Viewer",
+  "description": "Interactive web scraper dashboard and local catalog browser to extract product lists, descriptions, and images. Generates production-ready Playwright and Pandas crawler scripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
